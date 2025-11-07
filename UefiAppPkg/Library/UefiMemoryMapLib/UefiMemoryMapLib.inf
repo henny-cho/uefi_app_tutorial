@@ -1,0 +1,13 @@
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = UefiMemoryMapLib
+  FILE_GUID                      = 12345678-2222-2222-2222-123456789ABC
+  MODULE_TYPE                    = BASE
+  VERSION_STRING                 = 1.0
+  LIBRARY_CLASS                  = UefiMemoryMapLib
+
+[Sources]
+  UefiMemoryMapLib.c
+
+[Packages]
+  MdePkg/MdePkg.dec

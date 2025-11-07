@@ -1,0 +1,41 @@
+# Build outputs
+Build/
+output/
+Dist/
+
+# Temporary files
+*.tmp
+*.log
+*.o
+*.d
+*.efi
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# EDK2 specific
+Conf/
+*.efi
+*.fd
+*.rom
+
+# QEMU files
+*.qcow2
+*.img
+
+# OVMF firmware files (can be installed system-wide)
+ovmf/

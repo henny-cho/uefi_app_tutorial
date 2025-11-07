@@ -1,0 +1,13 @@
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = UefiIoLib
+  FILE_GUID                      = 12345678-4444-4444-4444-123456789ABC
+  MODULE_TYPE                    = BASE
+  VERSION_STRING                 = 1.0
+  LIBRARY_CLASS                  = UefiIoLib
+
+[Sources]
+  UefiIoLib.c
+
+[Packages]
+  MdePkg/MdePkg.dec
